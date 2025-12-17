@@ -1,0 +1,19 @@
+import HomePage from './pages/home'
+import LoginPage from './pages/login'
+import AdminPage from './pages/admin'
+import { Route, Routes } from 'react-router-dom'
+
+function App() {
+
+  return (
+    <div className='w-full h-screen'>
+      <Routes>
+        <Route path='/' element={<HomePage />} />
+        <Route path='/admin/*' element={<AdminPage />} />
+        <Route path='/login' element={<LoginPage />} />
+      </Routes>
+    </div>
+  )
+}
+
+export default App
