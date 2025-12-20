@@ -6,7 +6,7 @@ import { Route, Routes } from 'react-router-dom'
 function App() {
 
   return (
-    <div className='w-full h-screen'>
+    <div className='w-full h-screen bg-primary text-secondary'>
       <Routes>
         <Route path='/' element={<HomePage />} />
         <Route path='/admin/*' element={<AdminPage />} />
